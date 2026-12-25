@@ -1,0 +1,100 @@
+!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FilipMC Launcher</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#050b07;color:white;font-family:Arial}
+header{padding:20px;background:#07140b;border-bottom:2px solid #39ff14;display:flex;justify-content:space-between;flex-wrap:wrap}
+.logo{font-size:27px;font-weight:bold}.logo span{color:#39ff14}
+nav a{color:white;margin:8px;text-decoration:none}
+.hero{text-align:center;padding:65px 15px;background:linear-gradient(120deg,#06210c,#126324,#050b07)}
+h1{font-size:42px}.green{color:#39ff14}
+button{background:#39ff14;color:#001500;border:0;border-radius:9px;padding:13px 20px;font-weight:bold;cursor:pointer}
+section{padding:25px;max-width:1100px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#101a13;border:1px solid #27c83b;border-radius:14px;padding:22px;text-align:center}
+.price{font-size:32px;color:#39ff14;font-weight:bold}
+input{padding:12px;background:#080e09;color:white;border:1px solid #bd42ff;border-radius:8px;width:100%;margin:10px 0}
+.purple{border-color:#bd42ff}
+a.download{display:inline-block;background:#39ff14;color:black;padding:12px;border-radius:8px;text-decoration:none;font-weight:bold}
+footer{text-align:center;padding:25px;border-top:1px solid #39ff14;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Filip<span>MC</span> Launcher</div>
+<nav>
+<a href="#home">Start</a>
+<a href="#sklep">Sklep</a>
+<a href="#mody">Mody</a>
+<a href="#pobieranie">Pobieranie</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>Witaj w <span class="green">FilipMC Launcher!</span></h1>
+<p>Twój Minecraft. Twoje zasady.</p>
+<a class="download" href="#pobieranie">Pobierz launcher</a>
+</div>
+
+<section id="sklep">
+<h2>🛒 Sklep Minecraft</h2>
+<p>Kup swoją wersję Minecraft i zacznij grać już teraz!</p>
+<div class="grid">
+<div class="card">
+<h3>Minecraft Java Edition</h3>
+<div class="price">10 zł</div>
+<button onclick="alert('Skontaktuj się ze sprzedawcą w sprawie licencji.')">Kup teraz</button>
+</div>
+<div class="card">
+<h3>Minecraft Bedrock Edition</h3>
+<div class="price">200 zł</div>
+<button onclick="alert('Skontaktuj się ze sprzedawcą w sprawie licencji.')">Kup teraz</button>
+</div>
+<div class="card purple">
+<h3>💜 Oferta dla Oliwii</h3>
+<h3>Minecraft Deluxe Edition</h3>
+<div id="cena" class="price">???</div>
+<input id="haslo" type="password" placeholder="Wpisz hasło">
+<button onclick="odblokuj()">Odblokuj ofertę</button>
+<p id="wynik">Oferta specjalna czeka!</p>
+</div>
+</div>
+</section>
+
+<section id="mody">
+<h2>🧩 Pobieranie modów</h2>
+<div class="grid">
+<div class="card"><h3>Sodium</h3><a class="download" href="https://modrinth.com/mod/sodium">Pobierz</a></div>
+<div class="card"><h3>Iris Shaders</h3><a class="download" href="https://modrinth.com/mod/iris">Pobierz</a></div>
+<div class="card"><h3>Fabric</h3><a class="download" href="https://fabricmc.net/use/installer/">Pobierz</a></div>
+<div class="card"><h3>Forge</h3><a class="download" href="https://files.minecraftforge.net/">Pobierz</a></div>
+</div>
+</section>
+
+<section id="pobieranie">
+<h2>💻 FilipMC Launcher</h2>
+<div class="card">
+<h3>Launcher dla Windows</h3>
+<p>Instalator zostanie udostępniony po przygotowaniu aplikacji.</p>
+</div>
+</section>
+
+<footer>© 2026 FilipMC Launcher</footer>
+
+<script>
+function odblokuj(){
+if(document.getElementById('haslo').value==='214'){
+document.getElementById('cena').textContent='0 zł';
+document.getElementById('wynik').textContent='🎉 Oliwia, Twoja oferta jest darmowa!';
+}else{
+document.getElementById('wynik').textContent='Nieprawidłowe hasło!';
+}
+}
+</script>
+</body>
+</html>
+HTML
